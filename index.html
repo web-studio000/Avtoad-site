@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AvtoAD — Автосервис в Барнауле</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header class="header">
+    <div class="container header-inner">
+      <a href="index.html" class="logo">
+        <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#ff5500" stroke-width="2.2">
+          <circle cx="12" cy="12" r="3"></circle>
+          <path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 0 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-4 0v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 0 1-2.83-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1 0-4h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 0 1 2.83-2.83l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 0 1 4 0v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 0 1 2.83 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 0 1 0 4h-.09a1.65 1.65 0 0 0-1.51 1z"></path>
+        </svg>
+        <span>Avto<b>AD</b></span>
+      </a>
+
+      <nav class="nav">
+        <a href="index.html" class="nav-link active">Главная</a>
+        <div class="nav-item">
+          <button type="button" id="servicesDropBtn" class="nav-link">Услуги ▾</button>
+          <div id="servicesDropMenu" class="dropdown-menu">
+            <a href="services.html">Все 12 услуг и поиск <span>→</span></a>
+            <a href="engine.html">Ремонт двигателя <span>от 1 500 ₽</span></a>
+            <a href="chassis.html">Ходовая и подвеска <span>от 900 ₽</span></a>
+            <a href="oil.html">Замена масла и ТО <span>от 700 ₽</span></a>
+            <a href="services.html">Автоэлектрика <span>от 1 200 ₽</span></a>
+          </div>
+        </div>
+        <a href="reviews.html" class="nav-link">Отзывы</a>
+        <a href="contacts.html" class="nav-link">Контакты</a>
+      </nav>
+
+      <a href="#booking" class="btn btn-small">Записаться</a>
+    </div>
+  </header>
+
+  <section class="hero">
+    <div class="container hero-grid">
+      <div class="reveal">
+        <span class="badge">Барнаул • Федеральный стандарт СТО</span>
+        <h1>Честный ремонт авто с гарантией до 1 года</h1>
+        <p>Компьютерная диагностика, ремонт двигателя и подвески. Запчасти в наличии на складе по цене ниже дилера.</p>
+        <div class="hero-btns">
+          <a href="#booking" class="btn">Записаться на сервис</a>
+          <a href="services.html" class="btn btn-outline">Каталог из 12 услуг</a>
+        </div>
+      </div>
+
+      <div class="hero-card reveal">
+        <div class="status-pill">● Наличие свободного бокса уточняйте по связи</div>
+        <h3>Экспресс-прайс Барнаул</h3>
+        <ul>
+          <li>Диагностика подвески <span>0 ₽ при ремонте</span></li>
+          <li>Компьютерная диагностика <span>1 500 ₽</span></li>
+          <li>Замена масла в ДВС <span>от 700 ₽</span></li>
+          <li>Замена ремня ГРМ <span>от 4 500 ₽</span></li>
+        </ul>
+        <a href="#booking" class="btn" style="width: 100%; text-align: center;">Уточнить время и записаться</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="stats">
+    <div class="container stats-grid">
+      <div class="stat-item reveal">
+        <h3>12+ лет</h3>
+        <p>опыта мастеров в Барнауле</p>
+      </div>
+      <div class="stat-item reveal">
+        <h3>1 год</h3>
+        <p>официальная гарантия</p>
+      </div>
+      <div class="stat-item reveal">
+        <h3>350+</h3>
+        <p>запчастей на складе</p>
+      </div>
+      <div class="stat-item reveal">
+        <h3>4.9 ★</h3>
+        <p>рейтинг в 2ГИС</p>
+      </div>
+    </div>
+  </section>
+  <section class="section">
+    <div class="container">
+      <h2 class="section-title reveal">Популярные направления</h2>
+      <p class="section-sub reveal">Откройте нужный раздел или перейдите в полный каталог с поиском по работам</p>
+
+      <div class="grid-3">
+        <a href="engine.html" class="card reveal">
+          <div class="card-photo">
+            <img src="images/engine.jpg" alt="Ремонт двигателя">
+          </div>
+          <span class="cat-tag">ДВИГАТЕЛЬ И ГРМ</span>
+          <h3>Ремонт двигателя и ТО</h3>
+          <p>Диагностика ДВС, эндоскопия цилиндров, замена ремней и цепей ГРМ.</p>
+          <div class="card-bottom">
+            <span class="price">от 1 500 ₽</span>
+            <span class="link-arrow">Подробнее →</span>
+          </div>
+        </a>
+
+        <a href="chassis.html" class="card reveal">
+          <div class="card-photo">
+            <img src="images/chassis.jpg" alt="Ходовая часть">
+          </div>
+          <span class="cat-tag">ПОДВЕСКА И ТОРМОЗА</span>
+          <h3>Ходовая часть и развал</h3>
+          <p>Проверка подвески на стенде, замена стоек, шаровых и 3D развал-схождение.</p>
+          <div class="card-bottom">
+            <span class="price">от 900 ₽</span>
+            <span class="link-arrow">Подробнее →</span>
+          </div>
+        </a>
+
+        <a href="oil.html" class="card reveal">
+          <div class="card-photo">
+            <img src="images/oil.jpg" alt="Замена масла и ТО">
+          </div>
+          <span class="cat-tag">МАСЛО И ФИЛЬТРЫ</span>
+          <h3>Экспресс-замена масла и ТО</h3>
+          <p>Замена масла в ДВС, АКПП и вариаторе. Оригинальные фильтры в наличии.</p>
+          <div class="card-bottom">
+            <span class="price">от 700 ₽</span>
+            <span class="link-arrow">Подробнее →</span>
+          </div>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" style="padding-top: 0;">
+    <div class="container">
+      <h2 class="section-title reveal">Наш автосервис в Барнауле</h2>
+      <p class="section-sub reveal">Чистые тёплые боксы, современное оборудование и прозрачная работа при клиенте</p>
+
+      <div class="grid-3">
+        <div class="card reveal">
+          <div class="card-photo">
+            <img src="images/hero.jpg" alt="Ремонтная зона AvtoAD">
+          </div>
+          <h3>5 подъёмников в работе</h3>
+          <p>Принимаем легковые авто, кроссоверы и коммерческий транспорт без долгих очередей.</p>
+        </div>
+
+        <div class="card reveal">
+          <div class="card-photo">
+            <img src="images/about.jpg" alt="Компьютерная диагностика">
+          </div>
+          <h3>Дилерские сканеры</h3>
+          <p>Точно читаем ошибки по всем блокам: двигатель, коробка передач, ABS и подушки.</p>
+        </div>
+
+        <div class="card reveal">
+          <div class="card-photo">
+            <img src="images/zone.jpg" alt="Зона приёмки клиентов">
+          </div>
+          <h3>Комфортная приёмка</h3>
+          <p>Можете наблюдать за ремонтом в ремзоне или подождать в комнате отдыха с кофе и Wi-Fi.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="booking" class="section" style="padding-top: 0;">
+    <div class="container booking-box reveal">
+      <div>
+        <h2 class="section-title" style="font-size: 30px;">Рассчитаем стоимость ремонта</h2>
+        <p style="color: #9ca3af;">Оставьте телефон — мастер перезвонит через 5 минут и назовёт точную цену с учётом запчастей.</p>
+      </div>
+      <form class="booking-form" onsubmit="event.preventDefault(); alert('Заявка принята! В субботу подключим отправку в Telegram.');">
+        <input type="text" placeholder="Ваше имя" required>
+        <input type="tel" placeholder="+7 (___) ___-__-__" required>
+        <input type="text" placeholder="Марка и модель авто">
+        <button type="submit" class="btn">Узнать стоимость</button>
+      </form>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div>
+        <div class="logo">Avto<b>AD</b></div>
+        <p class="footer-copy">г. Барнаул, Павловский тракт, 188 • Ежедневно 09:00 – 21:00</p>
+      </div>
+      <div class="footer-phone">+7 (3852) 55-44-33</div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
