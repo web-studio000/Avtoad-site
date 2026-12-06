@@ -753,3 +753,14 @@ body {
   object-fit: cover;
   display: block;
 }
+.footer-phone,
+.footer-phone:visited {
+  color: #ffffff;
+  text-decoration: none;
+  font-weight: 700;
+  font-size: 18px;
+}
+
+.footer-phone:hover {
+  color: #ff5500;
+}
