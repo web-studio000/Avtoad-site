@@ -764,3 +764,18 @@ body {
 .footer-phone:hover {
   color: #ff5500;
 }
+footer a,
+.footer a,
+.footer-phone,
+.footer-phone:link,
+.footer-phone:visited,
+a[href^="tel"] {
+  color: #ffffff !important;
+  text-decoration: none !important;
+  font-weight: 700;
+}
+
+.footer-phone:hover,
+a[href^="tel"]:hover {
+  color: #ff5500 !important;
+}

@@ -79,9 +79,18 @@
         </div>
       </div>
 
-      <div class="map-wrap reveal">
-        <iframe src="https://yandex.ru" width="100%" height="420" frameborder="0" allowfullscreen="true"></iframe>
-      </div>
+<div class="map-wrap reveal" style="border-radius: 16px; overflow: hidden; border: 1px solid #282e3b; background: #141821;">
+  <iframe id="yaMapFrame" width="100%" height="420" frameborder="0" style="display: block;"></iframe>
+</div>
+<div style="margin-top: 16px; text-align: center;">
+  <a id="yaRouteLink" target="_blank" class="btn btn-outline">Построить маршрут в Яндекс.Картах →</a>
+</div>
+<script>
+  const coords = "83.671316,53.344619";
+  document.getElementById("yaMapFrame").src = ["https://", "yandex.ru/map-widget/v1/?ll=83.671316%2C53.344619&z=16&pt=", coords, ",pm2rdm"].join("");
+  document.getElementById("yaRouteLink").href = ["https://", "yandex.ru/maps/?rtext=~53.344619%2C83.671316"].join("");
+</script>
+
     </div>
   </section>
 
