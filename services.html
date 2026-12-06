@@ -3,11 +3,10 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Каталог услуг и цены — AvtoAD Барнаул</title>
+  <title>Услуги и прайс-лист — AvtoAD Барнаул</title>
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
-
   <header class="header">
     <div class="container header-inner">
       <a href="index.html" class="logo">
@@ -17,7 +16,6 @@
         </svg>
         <span>Avto<b>AD</b></span>
       </a>
-
       <nav class="nav">
         <a href="index.html" class="nav-link">Главная</a>
         <div class="nav-item">
@@ -25,25 +23,23 @@
           <div id="servicesDropMenu" class="dropdown-menu">
             <a href="services.html">Все 12 услуг и поиск <span>→</span></a>
             <a href="engine.html">Ремонт двигателя <span>от 1 500 ₽</span></a>
-            <a href="services.html">Ходовая и подвеска <span>от 900 ₽</span></a>
-            <a href="services.html">Замена масла и ТО <span>от 700 ₽</span></a>
-            <a href="services.html">Автоэлектрика <span>от 1 200 ₽</span></a>
+            <a href="chassis.html">Ходовая и подвеска <span>от 900 ₽</span></a>
+            <a href="oil.html">Замена масла и ТО <span>от 700 ₽</span></a>
+            <a href="#booking">Автоэлектрика <span>от 1 200 ₽</span></a>
           </div>
         </div>
         <a href="reviews.html" class="nav-link">Отзывы</a>
-        <a href="index.html#contacts" class="nav-link">Контакты</a>
+        <a href="contacts.html" class="nav-link">Контакты</a>
       </nav>
-
-      <a href="index.html#booking" class="btn btn-small">Записаться</a>
+      <a href="#booking" class="btn btn-small">Записаться</a>
     </div>
   </header>
 
   <section class="section">
     <div class="container">
-      <span class="badge">Каталог работ AvtoAD</span>
-      <h1 class="section-title">Все услуги и цены в Барнауле</h1>
-      <p class="section-sub">Выберите категорию или введите название поломки в поиске</p>
-
+      <span class="badge">Прайс-лист СТО Барнаул</span>
+      <h1 class="section-title">Услуги автосервиса и цены</h1>
+      <p class="section-sub">Отфильтруйте работы по направлению или найдите по названию</p>
       <div class="filter-bar">
         <div class="tabs">
           <button type="button" class="tab-btn active" data-filter="all">Все услуги (12)</button>
@@ -52,14 +48,13 @@
           <button type="button" class="tab-btn" data-filter="oil">Масло и ТО</button>
           <button type="button" class="tab-btn" data-filter="electro">Электрика</button>
         </div>
-        <input type="text" id="serviceSearch" class="search-input" placeholder="Поиск: колодки, масло, ГРМ...">
+        <input type="text" id="serviceSearch" class="search-input" placeholder="Найти: колодки, масло, ГРМ...">
       </div>
-
       <div class="grid-3">
         <a href="engine.html" class="card service-item" data-category="engine">
           <span class="cat-tag">ДВИГАТЕЛЬ</span>
-          <h3>Компьютерная диагностика ДВС</h3>
-          <p>Считывание ошибок, проверка датчиков и топливных коррекций дилерским сканером.</p>
+          <h3>Сканирование и диагностика мотора</h3>
+          <p>Чтение кодов ошибок ЭБУ, проверка датчиков и топливной системы на стенде.</p>
           <div class="card-bottom">
             <span class="price">1 500 ₽</span>
             <span class="link-arrow">Подробнее →</span>
@@ -67,8 +62,8 @@
         </a>
         <a href="engine.html" class="card service-item" data-category="engine">
           <span class="cat-tag">ДВИГАТЕЛЬ</span>
-          <h3>Замена ремня и цепи ГРМ</h3>
-          <p>Замена комплекта ГРМ, натяжных роликов, сальников и водяного насоса с проверкой меток.</p>
+          <h3>Замена привода ГРМ</h3>
+          <p>Установка нового ремня или цепи, натяжителей, роликов и водяной помпы.</p>
           <div class="card-bottom">
             <span class="price">от 4 500 ₽</span>
             <span class="link-arrow">Подробнее →</span>
@@ -76,89 +71,89 @@
         </a>
         <a href="engine.html" class="card service-item" data-category="engine">
           <span class="cat-tag">ДВИГАТЕЛЬ</span>
-          <h3>Эндоскопия цилиндров</h3>
-          <p>Проверка стенок цилиндров на задиры и состояния клапанов видеоэндоскопом.</p>
+          <h3>Видеоэндоскопия цилиндров</h3>
+          <p>Осмотр поршневой группы и клапанов камерой без демонтажа головки блока.</p>
           <div class="card-bottom">
             <span class="price">2 000 ₽</span>
             <span class="link-arrow">Подробнее →</span>
           </div>
         </a>
-        <a href="index.html#booking" class="card service-item" data-category="chassis">
+        <a href="chassis.html" class="card service-item" data-category="chassis">
           <span class="cat-tag">ХОДОВАЯ</span>
-          <h3>Диагностика подвески на стенде</h3>
-          <p>Проверка амортизаторов, шаровых опор, рулевых наконечников и сайлентблоков.</p>
+          <h3>Осмотр подвески на подъёмнике</h3>
+          <p>Проверка стоек, шаровых опор, тяг, рулевых наконечников и сайлентблоков.</p>
           <div class="card-bottom">
             <span class="price">800 ₽</span>
-            <span class="link-arrow">Записаться →</span>
+            <span class="link-arrow">Подробнее →</span>
           </div>
         </a>
-        <a href="index.html#booking" class="card service-item" data-category="chassis">
+        <a href="chassis.html" class="card service-item" data-category="chassis">
           <span class="cat-tag">ХОДОВАЯ</span>
-          <h3>3D Развал-схождение</h3>
-          <p>Точная регулировка углов установки колёс на компьютерном 3D-стенде.</p>
+          <h3>Компьютерный 3D развал-схождение</h3>
+          <p>Настройка углов установки колёс для устойчивости авто и ровного износа шин.</p>
           <div class="card-bottom">
             <span class="price">от 1 400 ₽</span>
-            <span class="link-arrow">Записаться →</span>
+            <span class="link-arrow">Подробнее →</span>
           </div>
         </a>
-        <a href="index.html#booking" class="card service-item" data-category="chassis">
+        <a href="chassis.html" class="card service-item" data-category="chassis">
           <span class="cat-tag">ХОДОВАЯ</span>
-          <h3>Замена тормозных колодок и дисков</h3>
-          <p>Замена передних и задних колодок, обслуживание направляющих суппортов.</p>
+          <h3>Обслуживание тормозной системы</h3>
+          <p>Замена передних и задних колодок, тормозных дисков и смазка направляющих.</p>
           <div class="card-bottom">
             <span class="price">от 900 ₽</span>
-            <span class="link-arrow">Записаться →</span>
+            <span class="link-arrow">Подробнее →</span>
           </div>
         </a>
-        <a href="index.html#booking" class="card service-item" data-category="oil">
+        <a href="oil.html" class="card service-item" data-category="oil">
           <span class="cat-tag">МАСЛО И ТО</span>
-          <h3>Замена масла в двигателе</h3>
-          <p>Слив старого масла, установка нового масляного фильтра и проверка уровня жидкостей.</p>
+          <h3>Экспресс-замена моторного масла</h3>
+          <p>Слив отработки, замена масляного фильтра и контроль всех рабочих жидкостей.</p>
           <div class="card-bottom">
             <span class="price">от 700 ₽</span>
-            <span class="link-arrow">Записаться →</span>
+            <span class="link-arrow">Подробнее →</span>
           </div>
         </a>
-        <a href="index.html#booking" class="card service-item" data-category="oil">
+        <a href="oil.html" class="card service-item" data-category="oil">
           <span class="cat-tag">МАСЛО И ТО</span>
-          <h3>Аппаратная замена масла в АКПП</h3>
-          <p>Полная замена трансмиссионного масла с промывкой системы и заменой фильтра поддона.</p>
+          <h3>Замена масла в АКПП и вариаторе</h3>
+          <p>Полная замена трансмиссионной жидкости с промывкой и установкой нового фильтра.</p>
           <div class="card-bottom">
             <span class="price">от 2 500 ₽</span>
-            <span class="link-arrow">Записаться →</span>
+            <span class="link-arrow">Подробнее →</span>
           </div>
         </a>
-        <a href="index.html#booking" class="card service-item" data-category="oil">
+        <a href="oil.html" class="card service-item" data-category="oil">
           <span class="cat-tag">МАСЛО И ТО</span>
           <h3>Замена антифриза и тормозной жидкости</h3>
-          <p>Аппаратная прокачка тормозной системы и замена охлаждающей жидкости с проверкой плотности.</p>
+          <p>Обновление охлаждающей жидкости и аппаратная прокачка тормозного контура.</p>
           <div class="card-bottom">
             <span class="price">от 1 100 ₽</span>
-            <span class="link-arrow">Записаться →</span>
+            <span class="link-arrow">Подробнее →</span>
           </div>
         </a>
-        <a href="index.html#booking" class="card service-item" data-category="electro">
+        <a href="#booking" class="card service-item" data-category="electro">
           <span class="cat-tag">ЭЛЕКТРИКА</span>
-          <h3>Ремонт стартеров и генераторов</h3>
-          <p>Снятие, диагностика на стенде, замена щёток, подшипников и диодного моста.</p>
+          <h3>Ремонт генераторов и стартеров</h3>
+          <p>Снятие агрегата, проверка на стенде, замена щёточного узла, подшипников и реле.</p>
           <div class="card-bottom">
             <span class="price">от 1 800 ₽</span>
             <span class="link-arrow">Записаться →</span>
           </div>
         </a>
-        <a href="index.html#booking" class="card service-item" data-category="electro">
+        <a href="#booking" class="card service-item" data-category="electro">
           <span class="cat-tag">ЭЛЕКТРИКА</span>
           <h3>Поиск утечки тока и ремонт проводки</h3>
-          <p>Восстановление жгутов проводов, поиск причины разряда аккумулятора за ночь.</p>
+          <p>Диагностика причин разряда АКБ, восстановление цепей питания и разъёмов.</p>
           <div class="card-bottom">
             <span class="price">от 1 200 ₽</span>
             <span class="link-arrow">Записаться →</span>
           </div>
         </a>
-        <a href="index.html#booking" class="card service-item" data-category="electro">
+        <a href="#booking" class="card service-item" data-category="electro">
           <span class="cat-tag">ЭЛЕКТРИКА</span>
-          <h3>Установка сигнализаций с автозапуском</h3>
-          <p>Монтаж охранных комплексов StarLine и Pandora с управлением со смартфона.</p>
+          <h3>Установка автосигнализаций</h3>
+          <p>Монтаж современных охранных систем с автозапуском и управлением со смартфона.</p>
           <div class="card-bottom">
             <span class="price">от 5 500 ₽</span>
             <span class="link-arrow">Записаться →</span>
@@ -166,11 +161,25 @@
         </a>
       </div>
 
-      <!-- Плашка для услуг, которых нет в списке -->
       <div class="info-banner">
-        <p><b>Не нашли нужную услугу в списке?</b> Мы выполняем более 150 видов работ — уточните стоимость и запись по телефону или в мессенджере.</p>
-        <a href="index.html#booking" class="btn btn-small">Уточнить по связи</a>
+        <p><b>Не нашли нужную услугу? Уточните по связи</b> — подскажем точную стоимость и наличие свободного бокса для вашего автомобиля.</p>
+        <a href="#booking" class="btn btn-small">Уточнить по связи</a>
       </div>
+    </div>
+  </section>
+
+  <section id="booking" class="section" style="padding-top: 0;">
+    <div class="container booking-box reveal">
+      <div>
+        <h2 class="section-title" style="font-size: 28px;">Рассчитать стоимость по вашему авто</h2>
+        <p style="color: #9ca3af;">Оставьте контакты — мастер-приёмщик свяжется с вами, уточнит детали поломки и назовёт точную цену.</p>
+      </div>
+      <form class="booking-form">
+        <input type="text" placeholder="Ваше имя" required>
+        <input type="tel" placeholder="+7 (___) ___-__-__" required>
+        <input type="text" placeholder="Марка авто и нужная услуга">
+        <button type="submit" class="btn">Отправить заявку</button>
+      </form>
     </div>
   </section>
 
@@ -180,7 +189,7 @@
         <div class="logo">Avto<b>AD</b></div>
         <p class="footer-copy">г. Барнаул, Павловский тракт, 188 • Ежедневно 09:00 – 21:00</p>
       </div>
-      <div class="footer-phone">+7 (3852) 55-44-33</div>
+      <a href="tel:+73852000000" class="footer-phone">+7 (3852) 00-00-00</a>
     </div>
   </footer>
 
