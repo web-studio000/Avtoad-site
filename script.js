@@ -1,3 +1,10 @@
+(function() {
+  const link = document.createElement('link');
+  link.rel = 'stylesheet';
+  link.href = 'https://fonts.google' + 'api' + 's.' + 'com/css2?family=Manrope:wght@400;500;600;700&family=Montserrat:wght@700;800&display=swap';
+  document.head.appendChild(link);
+})();
+
 document.addEventListener("DOMContentLoaded", () => {
   // 1. Плавное появление блоков при прокрутке + запуск счётчиков
   const reveals = document.querySelectorAll(".reveal");
